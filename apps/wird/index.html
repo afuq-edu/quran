@@ -1521,6 +1521,62 @@ html.cm-on #nav,html.cm-on #cuFab,html.cm-on .tchip{visibility:hidden}
 #scene,#amb,#lylSky{contain:strict;transform:translateZ(0)}
 .view.enter>*{animation-duration:.4s}
 </style>
+<style id="pace1205">/* سرعة التقدّم في مسار اللحاق (2026-12-05) */
+#cuHost .pc{width:100%;display:grid;gap:10px;padding:12px 12px 10px;border-radius:22px;background:color-mix(in srgb,var(--glass2) 80%,transparent);
+  border:1px solid color-mix(in srgb,var(--gold) 26%,transparent);box-shadow:0 12px 30px -20px rgba(0,0,0,.5);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.pc-g{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}
+.pc-g>div{display:grid;gap:1px;padding:6px 2px;border-radius:14px;background:color-mix(in srgb,var(--ink) 5%,transparent)}
+.pc-g small{font-size:.72rem;color:var(--ink2)}
+.pc-st[hidden]{display:none}
+.pc-g b{font-size:1.25rem;line-height:1.2;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.pc-g i{font-style:normal;font-size:.68rem;color:var(--ink3,var(--ink2));opacity:.85}
+.pc-g>div:first-child b{color:var(--gold)}
+.pc-gh{margin:0;display:flex;align-items:center;justify-content:center;gap:8px;font-size:.9rem;font-weight:600;padding:7px 10px;border-radius:12px;
+  background:color-mix(in srgb,var(--ink) 6%,transparent);transition:background .4s,color .4s}
+.pc.ahead .pc-gh{background:color-mix(in srgb,var(--good,#3FA66B) 18%,transparent);color:color-mix(in srgb,var(--good,#3FA66B) 75%,var(--ink))}
+.pc.behind .pc-gh{background:color-mix(in srgb,var(--late,#E08A4F) 18%,transparent);color:color-mix(in srgb,var(--late,#E08A4F) 75%,var(--ink))}
+.pc-gd{width:12px;height:12px;border-radius:50%;flex:none;border:2px dashed currentColor;opacity:.8}
+.pc-st{position:relative;display:grid;gap:4px}
+.pc-sb{display:grid;grid-template-columns:6.4em 1fr 3.2em;align-items:center;gap:8px;font-size:.78rem;color:var(--ink2)}
+.pc-sb span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc-sb s{display:block;height:7px;border-radius:99px;background:color-mix(in srgb,var(--ink) 9%,transparent);position:relative;overflow:hidden}
+.pc-sb s::after{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:var(--w,0%);border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--gold));transition:width .8s var(--ease)}
+.pc-sb b{font-weight:700;color:var(--ink);text-align:start;font-variant-numeric:tabular-nums}
+.pc-sb.off{opacity:.45}
+.pc-tl{position:absolute;top:-2px;bottom:-2px;inset-inline-start:calc(6.4em + 8px + (100% - 6.4em - 3.2em - 16px) * var(--x));width:0;border-inline-start:2px dashed color-mix(in srgb,var(--ink) 45%,transparent);pointer-events:none}
+.pc-re{justify-self:center;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid color-mix(in srgb,var(--gold) 50%,transparent);
+  background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--ink);font:inherit;font-size:.92rem;font-weight:600;cursor:pointer}
+.pc-re svg,.pcf-re svg{width:18px;height:18px;color:var(--gold)}
+.pc-re:active{transform:scale(.97)}
+/* the shadow runner on the road */
+.cm-gh{transition:transform 1s linear}
+.cm-gh .o{fill:none;stroke:color-mix(in srgb,var(--ink) 55%,transparent);stroke-width:2;stroke-dasharray:3 3}
+.cm-gh .i{fill:color-mix(in srgb,var(--ink) 35%,transparent)}
+/* finale */
+#cuFin .pcf{width:100%;display:grid;gap:8px;margin:4px 0 2px;padding:10px 12px;border-radius:18px;background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.pcf-h{display:grid;gap:2px}
+.pcf-h small{font-size:.8rem;color:var(--ink2)}
+.pcf-h b{font-size:1.5rem;color:var(--gold)}
+.pcf-h b i{font-style:normal;font-size:.8rem;color:var(--ink2);font-weight:500}
+.pcf-h em{font-style:normal;font-size:.85rem;font-weight:600}
+.pcf-h em.up{color:color-mix(in srgb,var(--good,#3FA66B) 80%,var(--ink))}
+.pcf-h em.dn{color:color-mix(in srgb,var(--late,#E08A4F) 80%,var(--ink))}
+#cuFin .pcf-re{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:2px;background:transparent;border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);color:var(--ink)}
+#cuFin .cf-card{max-height:calc(100vh - 30px);overflow-y:auto}
+/* restart sheet: above the road and the finale */
+#pcHost .scrim{z-index:80}
+#pcHost .sheet{z-index:81}
+.pcs-n{margin:0;font-size:.88rem;color:var(--ink2);line-height:1.7}
+.pcs-l{display:grid;gap:8px}
+.pcs-o{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px;padding:10px 14px;border-radius:18px;text-align:start;font:inherit;color:var(--ink);cursor:pointer;
+  background:color-mix(in srgb,var(--gold) 10%,transparent);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent)}
+.pcs-o span{display:grid;gap:2px}
+.pcs-o b{font-size:1rem}
+.pcs-o small{font-size:.8rem;color:var(--ink2)}
+.pcs-o em{font-style:normal;font-size:.82rem;font-weight:600;color:var(--gold);white-space:nowrap}
+.pcs-o.plain{background:color-mix(in srgb,var(--ink) 5%,transparent);border-color:color-mix(in srgb,var(--ink) 14%,transparent)}
+.pcs-o:active{transform:scale(.98)}
+</style>
 <style id="min1127">/* long press on the Quran dial → «إضافة دقائق قراءة» (owner 2026-11-27) */
 #dial{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .sheet.mn .mn-f{margin-top:14px}
@@ -2054,7 +2110,7 @@ html.rp-on,html.rp-on body{overflow:hidden}
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png" type="image/png">
 <style>html,body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}</style>
-<style>#v-settings::after{content:"نسخة الرابط 27/11 05:28";display:block;text-align:center;font-size:.78rem;opacity:.6;padding:14px 0 4px}</style>
+<style>#v-settings::after{content:"نسخة الرابط 05/12 13:43";display:block;text-align:center;font-size:.78rem;opacity:.6;padding:14px 0 4px}</style>
 </head>
 <body>
 <div id="splash" aria-hidden="true"><svg viewBox="0 0 120 120"><circle class="sp-r" cx="60" cy="60" r="52"/><path class="sp-m" d="M72 30a32 32 0 1 0 18 52a26 26 0 1 1-18-52z"/></svg><b>وِرد</b><small>قرآن وذكر كل يوم</small></div>
@@ -4624,6 +4680,124 @@ var TW_IMG={c:"data:image/webp;base64,UklGRk6mAABXRUJQVlA4IEKmAADwcASdASogA7gGPm
   document.addEventListener('submit',function(ev){var f=ev.target;if(!f||f.dataset.form!=='mn')return;ev.preventDefault();ev.stopPropagation();
     var i=$('#mnN');if(!add(i&&i.value)){if(i){i.focus();i.classList.add('mn-bad');setTimeout(function(){i.classList.remove('mn-bad');},600);}}},true);
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('#mnHost')&&$('#mnHost').innerHTML)close();});
+})();
+
+
+/* ---------- سرعة التقدّم في مسار اللحاق (owner 2026-12-05) ----------
+   «عندما ادخل مسار التعويض تقيس سرعة التقدم بالمسار كم السرعة بالتقدم واستطيع ان اعيد المسار مع السرعة المحسنة»
+   While the catch-up road is open the app measures how fast the user moves along it:
+   - dhikr: how many per minute (pauses longer than 15 s between taps do not count as path time);
+   - Quran: how much of the path time is reading (100% = reading without stopping; each pause counts up to 10 min).
+   The road shows «السرعة الآن» (last 30 s / 3 min), «متوسطك», «تصل بعد»; each station records its own speed.
+   «أعد المسار بسرعة أفضل» restarts the same amount with a target speed (+10%, +25%, the best so far): a «ظلّ» marker runs
+   along the road at that speed and the panel says how far ahead or behind the user is. Finished runs are kept in
+   ST.meta.cuRuns (last 40) for «أسرع من المرة السابقة» and the best speed. */
+(function(){
+  var CAPZ=15000,CAPQ=600000,RI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>';
+  function pg(u){return u.c==='pages';}
+  function prec(u){if(pg(u)){var v=tot(u.k,'pages')+tMs()/60000-u.base;return Math.max(0,Math.min(u.need,v));}return cuDone(u);}
+  function P(u){if(!u.pc)u.pc={a:0,l:Date.now(),d:prec(u),s:[[0,prec(u)]],sm:[],tp:null};return u.pc;}
+  function cap(u,dd){return pg(u)?Math.max(CAPQ,dd*60000*1.05):CAPZ;}
+  function aNow(u){var p=P(u);return p.a+Math.min(Date.now()-p.l,p.d>=u.need?0:cap(u,0));}
+  function step(u){var p=P(u),now=Date.now(),d=prec(u);if(d===p.d)return;
+    var dd=d-p.d;if(dd<0){p.d=d;p.l=now;return;}
+    p.a+=Math.min(now-p.l,cap(u,dd));p.l=now;p.d=d;
+    var last=p.s[p.s.length-1];if(last&&p.a-last[0]<1500&&p.s.length>1){last[0]=p.a;last[1]=d;}else p.s.push([p.a,d]);
+    if(p.s.length>160)p.s.splice(1,p.s.length-160);
+    CUS.forEach(function(x,i){if(p.sm[i]==null&&d>=Math.ceil(u.need*x.f-1e-9)-1e-9)p.sm[i]=p.a;});
+    if(d>=u.need&&!p.rec){p.rec=1;rec(u);}}
+  function rate(u,amt,ms){if(ms<1000)return 0;return amt/(ms/60000);}
+  function avg(u){var p=P(u);return rate(u,p.d,aNow(u));}
+  function nowRate(u){var p=P(u),a=aNow(u),W=pg(u)?180000:30000,k=p.s[0];
+    for(var i=p.s.length-1;i>=0;i--){if(a-p.s[i][0]>=W){k=p.s[i];break;}}
+    if(a<8000)return 0;return rate(u,p.d-k[1],a-k[0]);}
+  function runs(){var r=ST.meta.cuRuns;return Array.isArray(r)?r:(ST.meta.cuRuns=[]);}
+  function rec(u){var p=P(u),r=runs(),pv=prev(u.c);r.push({c:u.c,n:u.need,a:Math.round(p.a),p:+avg(u).toFixed(3),tp:p.tp||0,t:Date.now(),pv:pv?pv.p:0});if(r.length>40)r.splice(0,r.length-40);save();}
+  function prev(c){var r=runs();for(var i=r.length-1;i>=0;i--)if(r[i].c===c)return r[i];return null;}
+  function best(c,skipLast){var b=0,r=runs(),n=r.length-(skipLast?1:0);for(var i=0;i<n;i++)if(r[i].c===c&&r[i].p>b)b=r[i].p;return b;}
+  /* how a speed reads */
+  function sp(u,v){if(!(v>0))return '—';if(pg(u))return pct(Math.min(100,v*100));return v<10?dg((Math.round(v*10)/10).toString()):fmt(v);}
+  function spU(u){return pg(u)?'قراءة متصلة':'في الدقيقة';}
+  function eta(m){if(!(m>0)||!isFinite(m))return '—';if(m<1)return fmt(Math.max(1,Math.ceil(m*60)))+' ثانية';return fmtDur(Math.ceil(m));}
+  function amt(u,v){v=Math.abs(v);if(pg(u)){var s=Math.round(v*60);if(s<60)return fmt(s)+' ث';return fmtDur(v);}return uq(u.c,Math.round(v));}
+  function ghost(u){var p=P(u);return p.tp?Math.min(u.need,p.tp*aNow(u)/60000):-1;}
+
+  function panel(u){var p=P(u),fin=p.d>=u.need;
+    var h='<section class="pc'+(p.tp?' has-gh':'')+'" id="pcBox" aria-label="سرعة التقدّم في المسار"><div class="pc-g">'
+      +'<div><small>'+(fin?'سرعتك':'السرعة الآن')+'</small><b class="num" id="pcNow">—</b><i>'+spU(u)+'</i></div>'
+      +'<div><small>متوسطك</small><b class="num" id="pcAvg">—</b><i>'+spU(u)+'</i></div>'
+      +'<div><small>'+(fin?'وقت المسار':'تصل بعد')+'</small><b class="num" id="pcEta">—</b><i id="pcEtaI">'+(fin?'من الوقت الفعلي':'بهذه السرعة')+'</i></div></div>';
+    if(p.tp)h+='<p class="pc-gh" id="pcGh"><span class="pc-gd" aria-hidden="true"></span><span id="pcGhT"></span></p>';
+    h+='<div class="pc-st" id="pcSt" aria-label="سرعة كل محطة"></div>';
+    if(p.d>0)h+='<button type="button" class="pc-re" data-act="pc-re">'+RI+'<span>أعد المسار بسرعة أفضل</span></button>';
+    return h+'</section>';}
+  function stHTML(u,road){var p=P(u),b=pg(u)?1:0,prevA=0,prevN=0,out=[],mx=0;
+    CUS.forEach(function(x,i){var n=Math.ceil(u.need*x.f-1e-9);if(p.sm[i]!=null){var v=rate(u,n-prevN,p.sm[i]-prevA);out.push({t:x.t,v:v});if(v>mx)mx=v;prevA=p.sm[i];prevN=n;}else out.push({t:x.t,v:-1});});
+    mx=Math.max(mx,p.tp||0,b);
+    if(road){out=out.filter(function(o){return o.v>=0;});if(!out.length)return '';}
+    return out.map(function(o,i){var w=o.v>0?Math.max(6,Math.round(o.v/mx*100)):0;return '<div class="pc-sb'+(o.v<0?' off':'')+'"><span>'+o.t+'</span><s style="--w:'+w+'%"></s><b class="num">'+(o.v<0?'':sp(u,o.v))+'</b></div>';}).join('')
+      +(p.tp?'<i class="pc-tl" style="--x:'+(p.tp/mx).toFixed(3)+'" aria-hidden="true"></i>':'');}
+
+  function live(){var u=cuGet(),box=$('#pcBox');if(!u||!box)return;var p=P(u),fin=p.d>=u.need,n=nowRate(u),a=avg(u);
+    var e;e=$('#pcNow');if(e)e.textContent=sp(u,fin?a:(n||a));
+    e=$('#pcAvg');if(e)e.textContent=sp(u,a);
+    e=$('#pcEta');if(e)e.textContent=fin?eta(p.a/60000):eta((u.need-p.d)/(n||a));
+    var sig=p.sm.join(',')+'|'+(p.tp||0);var st=$('#pcSt');if(st&&st.dataset.k!==sig){st.innerHTML=stHTML(u,1);st.hidden=!st.innerHTML;st.dataset.k=sig;}
+    if(p.tp){var g=ghost(u),df=p.d-g,t=$('#pcGhT');
+      if(t)t.textContent=Math.abs(df)<(pg(u)?.1:1)?'مع هدف السرعة تمامًا':(df>0?'متقدّم على هدف السرعة بـ '+amt(u,df):'خلف هدف السرعة بـ '+amt(u,df));
+      box.classList.toggle('ahead',df>=0);box.classList.toggle('behind',df<0);
+      var path=$('#cmP'),gh=$('#cmGh');if(path&&gh&&path.getTotalLength){var L=path.getTotalLength(),q=path.getPointAtLength(L*Math.max(0,g)/u.need);gh.setAttribute('transform','translate('+q.x.toFixed(1)+' '+q.y.toFixed(1)+')');}}}
+
+  /* ---------- wrap the road ---------- */
+  var oH=cuHTML;cuHTML=function(){var h=oH.apply(this,arguments),u=cuGet();if(!u||!h)return h;P(u);
+    if(u.pc.tp)h=h.replace('<g class="cm-me"','<g class="cm-gh" id="cmGh"><circle r="11" class="o"/><circle r="5.5" class="i"/></g><g class="cm-me"');
+    var at=-1;['<button class="btn gold cm-go"','<div class="cm-tm','<button class="cm-tap"'].forEach(function(k){var i=h.indexOf(k);if(i>=0&&(at<0||i<at))at=i;});
+    if(at<0)at=h.lastIndexOf('</div></div>');
+    return h.slice(0,at)+panel(u)+h.slice(at);};
+  /* a new key when progress first appears (to show the restart button) or the target changes */
+  var oK=cuKey;cuKey=function(u){var p=u&&u.pc;return oK.apply(this,arguments)+'|'+(p&&p.d>0?1:0)+'|'+(p&&p.tp||0);};
+  var oO=cuOpen;cuOpen=function(){var r=oO.apply(this,arguments);try{live();}catch(e){}return r;};
+  var oC=cuCheck;cuCheck=function(){var u=cuGet();if(u)try{step(u);}catch(e){}var r=oC.apply(this,arguments);try{live();}catch(e){}return r;};
+
+  /* ---------- finale: the speed of this run, per station, against the last run ---------- */
+  var oF=cuFinale;cuFinale=function(){var r=oF.apply(this,arguments);try{var u=cuGet(),o=$('#cuFin');if(!u||!o)return r;var p=P(u),c=o.querySelector('.cf-card'),btn=c&&c.querySelector('.btn.gold');if(!btn)return r;
+      var a=p.d>0?rate(u,u.need,p.a):0,pv=null,rr=runs();for(var i=rr.length-2;i>=0;i--)if(rr[i].c===u.c){pv=rr[i];break;}
+      var bs=best(u.c,true),cmp='';
+      if(pv&&pv.p>0){var ch=Math.round((a/pv.p-1)*100);cmp=ch>=1?'<em class="up">أسرع من المرة السابقة بـ '+pct(ch)+'</em>':ch<=-1?'<em class="dn">أبطأ من المرة السابقة بـ '+pct(-ch)+'</em>':'<em>بسرعة المرة السابقة نفسها</em>';}
+      if(a>0&&a>bs&&bs>0)cmp+='<em class="up">أفضل سرعة لك حتى الآن</em>';
+      if(p.tp)cmp+=a>=p.tp?'<em class="up">بلغت هدف السرعة الذي اخترته</em>':'<em class="dn">لم تبلغ هدف السرعة بعد ('+sp(u,p.tp)+')</em>';
+      var d=document.createElement('div');d.className='pcf';
+      d.innerHTML='<div class="pcf-h"><small>سرعة تقدّمك في المسار</small><b class="num">'+sp(u,a)+' <i>'+spU(u)+'</i></b>'+cmp+'</div><div class="pc-st">'+stHTML(u)+'</div>';
+      c.insertBefore(d,btn);
+      var b2=document.createElement('button');b2.type='button';b2.className='btn pcf-re';b2.setAttribute('data-act','pc-re');b2.innerHTML=RI+'أعد المسار بسرعة أفضل';
+      btn.insertAdjacentElement('afterend',b2);}catch(e){}return r;};
+
+  /* ---------- restart with a better speed ---------- */
+  function choices(u){var p=P(u),a=p.d>0?avg(u):0,b=best(u.c,false),base=a||b,out=[],q=pg(u);
+    function add(v,t){if(!(v>0))return;if(q)v=Math.min(1,v);if(out.some(function(o){return Math.abs(o.v-v)/v<.04;}))return;out.push({v:v,t:t});}
+    if(base>0){if(q){add(base+.1,'أسرع قليلًا');add(base+.2,'أسرع بوضوح');add(1,'قراءة بلا توقّف');}else{add(base*1.1,'أسرع بـ '+pct(10));add(base*1.25,'أسرع بـ '+pct(25));}}
+    if(b>0&&b>base*1.04)add(b,'أفضل سرعة لك');
+    return out;}
+  function sheet(){var u=cuGet();if(!u)return;var g=$('#pcHost');if(!g){g=document.createElement('div');g.id='pcHost';document.body.appendChild(g);}
+    var p=P(u),a=p.d>0?avg(u):0,ch=choices(u);
+    var h='<div class="scrim" data-act="pc-x"></div><div class="sheet pcs" role="dialog" aria-label="أعد المسار بسرعة أفضل"><div class="sheet-in"><div class="grab"></div>'
+      +'<div class="sh-head"><span class="ico">'+RI+'</span><div><h2>أعد المسار بسرعة أفضل</h2><p>'+cuq(u,u.need)+' من جديد'+(a>0?' · سرعتك الآن '+sp(u,a)+' '+spU(u):'')+'</p></div><button class="round-btn" data-act="pc-x" aria-label="إغلاق">'+I.x+'</button></div>'
+      +'<p class="pcs-n">يسير «ظلّك» على الطريق بالسرعة التي تختارها، فترى في كل لحظة هل أنت أمامه أم خلفه.</p><div class="pcs-l">';
+    ch.forEach(function(o){h+='<button type="button" class="pcs-o" data-act="pc-go" data-v="'+o.v.toFixed(4)+'"><span><b>'+o.t+'</b><small class="num">'+sp(u,o.v)+' '+spU(u)+'</small></span><em class="num">تنهيه في '+eta(u.need/o.v)+'</em></button>';});
+    h+='<button type="button" class="pcs-o plain" data-act="pc-go" data-v="0"><span><b>بلا هدف سرعة</b><small>ابدأ المسار من جديد فقط</small></span></button></div></div></div>';
+    g.innerHTML=h;}
+  function closeSheet(){var g=$('#pcHost');if(g)g.innerHTML='';}
+  function restart(v){var u=cuGet();if(!u)return;var c=u.c,need=u.need;closeSheet();
+    var f=$('#cuFin');if(f)f.remove();var ce=$('#cmCele');if(ce)ce.innerHTML='';
+    if(c==='pages'&&T().run){/* keep reading: the new road starts from what is already read */}
+    cuStart(c,need);var n=cuGet();if(!n)return;n.pc=null;P(n);n.pc.tp=v>0?v:null;save();
+    var h=$('#cuHost');if(h){h.dataset.k='';h.innerHTML='';}cuOpen();
+    toast(v>0?'بدأ المسار من جديد · هدف السرعة '+sp(n,v)+' '+spU(n):'بدأ المسار من جديد',{gold:true});}
+  document.addEventListener('click',function(ev){var b=ev.target.closest('[data-act^="pc-"]');if(!b)return;var a=b.getAttribute('data-act');
+    if(a!=='pc-re'&&a!=='pc-x'&&a!=='pc-go')return;ev.stopPropagation();ev.preventDefault();
+    if(a==='pc-re'){play('soft');sheet();}else if(a==='pc-x')closeSheet();else{play('round');buzz(20);restart(+b.getAttribute('data-v'));}},true);
+  /* the panel keeps moving between taps (the shadow and «تصل بعد») */
+  setInterval(function(){if(!document.hidden&&document.documentElement.classList.contains('cm-on'))try{live();}catch(e){}},1000);
 })();
 
 
